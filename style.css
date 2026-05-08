@@ -1,1 +1,47 @@
-body {background-colore: Red}
+body {
+  background-color: rgb(228, 220, 220);
+}
+
+header {
+  background-color: rgb(209, 190, 190);
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+}
+header h1 {
+  margin: 0;
+  color: rgb(163, 45, 45);
+  font-size: 50px;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  flex-direction: column;
+  padding: 10px;
+  font-family: sans-serif;
+  font-size: 20px;
+  margin: 20px;
+  border: 5px white solid;
+  border-radius: 20px;
+  background-color: white;
+}
+.container p {
+  color: rgb(163, 45, 45);
+  margin-left: 20px;
+  font-size: 20px;
+}
+.container h2 {
+  color: rgb(163, 45, 45);
+  margin-left: 20px;
+}
+
+footer {
+  background-color: rgb(209, 190, 190);
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+}
