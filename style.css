@@ -65,3 +65,19 @@ footer {
   margin-left: 20px;
   font-size: 20px;
 }
+.sezione_scelta {
+  display: flex;
+  font-family: sans-serif;
+  flex-direction: column;
+  border: 5px white solid;
+  border-radius: 20px;
+  background-color: white;
+  margin: 20px;
+}
+.sezione_scelta p {
+  color: rgb(163, 45, 45);
+  margin-left: 20px;
+  font-size: 20px;
+  margin: 20px;
+  padding: 20px;
+}
